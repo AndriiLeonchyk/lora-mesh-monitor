@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lora-mesh-monitor"
-version = "0.1.0"
-description = "Python tool for monitoring and diagnosing a LoRa mesh network on STM32"
+version = "1.0.0"
+description = "Live monitor for a LoRa mesh network on STM32: reads the gateway node UART log, shows per-node RSSI, SNR, PDR and routes, logs to CSV"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Andrii Leonchyk" }]

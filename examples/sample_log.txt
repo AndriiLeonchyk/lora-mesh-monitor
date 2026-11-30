@@ -1,8 +1,30 @@
-boot: node 1 gateway ready
-PKT,src=2,dst=1,hops=0,rssi=-62,snr=9.5,len=12
-PKT,src=3,dst=1,hops=1,rssi=-88,snr=6.0,len=12
-PKT,src=2,dst=1,hops=0,rssi=-64,snr=9.0,len=16
-PKT,src=4,dst=1,hops=2,rssi=-101,snr=-2.5,len=12
-PKT,src=3,dst=1,hops=1,rssi=-90,snr=5.5,len=20
-PKT,src=2,dst=1,hops=0,rssi=-63,snr=9.25,len=12
-PKT,src=4,dst=1,hops=2,rssi=-104,snr=-4.0,len=12
+SX1276 init: status 0, RegVersion 0x12
+Encryption on, boot 7, counters 00070000..0007FFFF
+Mesh node 1D20, first msg_id 4711
+RX DELIVER [enc]: from 3A7F #120 ttl 3, RSSI -64 SNR 9: msg 1
+RX DELIVER+FWD [enc]: from 91C2 #833 ttl 3, RSSI -88 SNR 6: msg 1
+TX own #4711 ttl 3 [enc, 41 B on air]: msg 0
+DROP duplicate: from 3A7F #120 ttl 2, RSSI -91
+TX fwd: from 91C2 #833 ttl 2
+RX DELIVER [enc]: from B044 #52 ttl 2, RSSI -97 SNR -1: msg 1
+DROP own echo: from 1D20 #4711 ttl 2, RSSI -63
+RX DELIVER [enc]: from 3A7F #121 ttl 3, RSSI -66 SNR 9: msg 2
+RX DELIVER+FWD [enc]: from 91C2 #834 ttl 3, RSSI -90 SNR 5: msg 2
+TX fwd: from 91C2 #834 ttl 2
+RX DELIVER [enc]: from B044 #53 ttl 2, RSSI -99 SNR -2: msg 2
+RX: LoRa CRC error
+RX DELIVER [enc]: from 3A7F #122 ttl 3, RSSI -63 SNR 10: msg 3
+TX own #4712 ttl 3 [enc, 41 B on air]: msg 1
+DROP duplicate: from B044 #53 ttl 1, RSSI -92
+RX DELIVER+FWD [enc]: from 91C2 #836 ttl 3, RSSI -87 SNR 6: msg 4
+TX fwd: from 91C2 #836 ttl 2
+RX 9 B: not a mesh frame (error -3), RSSI -112
+RX DELIVER [enc]: from 3A7F #123 ttl 3, RSSI -65 SNR 9: msg 4
+RX DELIVER [enc]: from B044 #55 ttl 2, RSSI -101 SNR -4: msg 4
+DROP TTL expired: from B044 #55 ttl 0, RSSI -104
+RX DELIVER [enc]: from 3A7F #124 ttl 3, RSSI -64 SNR 9: msg 5
+RX DELIVER+FWD [enc]: from 91C2 #837 ttl 3, RSSI -89 SNR 6: msg 5
+TX fwd: from 91C2 #837 ttl 2
+RX DELIVER [enc]: from B044 #56 ttl 2, RSSI -98 SNR -2: msg 5
+TX own #4713 ttl 3 [enc, 41 B on air]: msg 2
+NODE 1D20: sent 3, fwd 4, rx 23, delivered 15, dup 2, own echo 1, ttl 1, bad 1, queue full 0, duty waits 0, auth 0, replay 0, plain 0
