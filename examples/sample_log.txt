@@ -1,0 +1,8 @@
+boot: node 1 gateway ready
+PKT,src=2,dst=1,hops=0,rssi=-62,snr=9.5,len=12
+PKT,src=3,dst=1,hops=1,rssi=-88,snr=6.0,len=12
+PKT,src=2,dst=1,hops=0,rssi=-64,snr=9.0,len=16
+PKT,src=4,dst=1,hops=2,rssi=-101,snr=-2.5,len=12
+PKT,src=3,dst=1,hops=1,rssi=-90,snr=5.5,len=20
+PKT,src=2,dst=1,hops=0,rssi=-63,snr=9.25,len=12
+PKT,src=4,dst=1,hops=2,rssi=-104,snr=-4.0,len=12
