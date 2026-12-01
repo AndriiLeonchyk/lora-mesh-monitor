@@ -10,6 +10,10 @@ Plug one node (the gateway) into the PC through a USB-UART adapter. The monitor 
 node's log, decodes every radio event and shows which nodes are in the network, how good
 each link is and how messages travel through it.
 
+![LoRa Mesh Monitor with real hardware](docs/screenshot.png)
+
+*Two Blue Pill + RFM95W boards on one desk: the gateway hears node 0E0C directly, 4 of 4 messages, RSSI -26 dBm, SNR 9 dB.*
+
 ## What it shows
 
 For every node the gateway hears:
@@ -75,8 +79,8 @@ covered by unit tests on any machine.
 pytest -v
 ```
 
-14 tests: every log line type of the firmware, Windows line endings and noise, RSSI/SNR averages,
-route detection, PDR with gaps, duplicates and `msg_id` wraparound, own echo handling, CSV output,
+15 tests: every log line type of the firmware, Windows line endings and noise, RSSI/SNR averages,
+route detection, PDR with gaps, duplicates and `msg_id` wraparound, own echo handling (and learning the gateway address from it), CSV output,
 and an end-to-end run over `examples/sample_log.txt`. CI runs them on Python 3.10 and 3.12.
 
 ## License

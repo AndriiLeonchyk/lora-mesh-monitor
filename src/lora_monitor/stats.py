@@ -131,8 +131,12 @@ class NetworkStats:
                 self.forwarded_rx += 1
         elif isinstance(ev, DropEvent):
             self.drops[ev.reason] = self.drops.get(ev.reason, 0) + 1
-            if ev.reason == "own echo" or ev.src == self.gateway:
+            if ev.reason == "own echo":
+                if self.gateway is None:
+                    self.gateway = ev.src  # started after boot: our own echo tells us who we are
                 return                   # our own message came back, not a remote node
+            if ev.src == self.gateway:
+                return
             n = self.node(ev.src)
             n.on_dropped_copy(ev.msg_id, ev.at)
             if ev.reason == "duplicate":

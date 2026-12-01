@@ -83,3 +83,9 @@ def test_csv_logger(tmp_path):
     assert rows[1] == "2026-12-01T12:00:00,rx,3A7F,12,2,1,-71,9,DELIVER enc"
     assert rows[2] == "2026-12-01T12:00:00,drop,3A7F,12,1,2,-80,,duplicate"
     assert len(rows) == 3
+
+
+def test_gateway_address_from_own_echo_when_boot_line_missed():
+    s = NetworkStats()
+    feed(s, "DROP own echo: from 0E0C #7 ttl 2, RSSI -30")
+    assert s.gateway == 0x0E0C and s.nodes == {}
